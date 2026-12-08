@@ -10,7 +10,8 @@ env/
 ENV/
 
 # Cloned third-party code to scan (not part of this project)
-repositories/
+# Anchored to the repo root so frontend/src/features/repositories/ is tracked.
+/repositories/
 
 # Node dependencies (also ignored by frontend/.gitignore)
 node_modules/
