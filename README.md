@@ -747,3 +747,5 @@ TEST_POSTGRES_URL=postgresql+psycopg://localhost/aisa_test pytest
 Each test runs in its own throwaway schema, which is dropped afterwards. For a
 PostgreSQL deployment, set `DATABASE_URL=postgresql+psycopg://user@host/dbname`
 and run `alembic upgrade head`.
+#   S e c u r i t y _ A n a l y s t  
+ 
